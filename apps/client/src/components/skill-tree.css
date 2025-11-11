@@ -1,0 +1,49 @@
+.skill-tree {
+  display: grid;
+  gap: 1.5rem;
+  padding: 2rem;
+  max-height: 80vh;
+  overflow: auto;
+  background: rgba(8, 10, 20, 0.9);
+  border-radius: 16px;
+}
+
+.skill-track {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skill-node {
+  background: rgba(17, 24, 48, 0.8);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  width: 220px;
+  min-height: 140px;
+}
+
+.skill-node[data-path='offense'] {
+  border-color: #ff7f50;
+}
+
+.skill-node[data-path='control'] {
+  border-color: #61dafb;
+}
+
+.skill-node[data-path='survivability'] {
+  border-color: #9bff86;
+}
+
+.skill-node[data-path='utility'] {
+  border-color: #f9d84a;
+}
+
+.skill-node h3 {
+  margin: 0 0 0.5rem;
+}
+
+.skill-node .meta {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+}
